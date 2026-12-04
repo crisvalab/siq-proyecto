@@ -19,7 +19,7 @@ def test_actividad_repetida():
 
 
 def test_precedente_que_no_existe():
-    p = proyecto(Actividad(id="B", duracion=1, precedentes=["Z"]))
+    p = proyecto(Actividad(id="A", duracion=1, precedentes=["Z"]))
     assert validar(p) == ["A: el precedente Z no existe"]
 
 
