@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "siq025": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "siq025-servidor"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
