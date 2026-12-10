@@ -1,0 +1,39 @@
+nombre: proyecto-ejemplo
+unidad_tiempo: días
+moneda: €
+actividades:
+- id: A
+  nombre: Definir requisitos
+  precedentes: []
+  duracion: 2
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
+- id: B
+  nombre: Preparar materiales
+  precedentes: []
+  duracion: 3
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
+- id: C
+  nombre: Construir prototipo
+  precedentes:
+  - A
+  - B
+  duracion: 4
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
+- id: D
+  nombre: Probar prototipo
+  precedentes:
+  - C
+  duracion: 2
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
