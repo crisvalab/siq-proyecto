@@ -14,3 +14,8 @@ Servidor MCP de planificación industrial, en Python con uv.
 - Las actividades de `proyectos/*.yaml` se cambian con las herramientas del servidor `siq025`, no editando el fichero: así se validan antes de guardar.
 - El abastecimiento no tiene herramienta: se edita en el YAML y, después, se vuelve a cargar el proyecto con `cargar_proyecto`.
 - Las duraciones van siempre en días.
+
+## Cálculos
+
+- Costes, envíos y plazos: pídelos a las herramientas de `siq025`, no los calcules.
+- Usamos PuLP 4: `solve` devuelve el resultado; no existen `LpStatus` ni `m.status`.
